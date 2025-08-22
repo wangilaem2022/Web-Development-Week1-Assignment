@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Learn the basics of HTML5, accessibility, and SEO with this beginner-friendly example page.">
+  <title>HTML5 Accessibility & SEO Basics</title>
+</head>
+<body>
+  <!-- Site Header -->
+  <header>
+    <h1>HTML5 Accessibility & SEO Basics</h1>
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="#Home">Home</a></li>
+        <li><a href="#Abou us">About Us</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Main Content -->
+  <main>
+    <!-- About Section -->
+    <section id="Home">
+      <h2>Main</h2>
+      <p>This page demonstrates the use of semantic HTML5 elements with accessibility and SEO in mind. By following best practices, we make content easier to understand for both users and search engines.</p>
+    </section>
+
+    <!-- Accessibility Section -->
+    <section id="About Us">
+      <h2>About Us</h2>
+      <article>
+        <h3>Why About Us</h3>
+        <p>There were challenges, of course. Deadlines felt tight, ideas sometimes clashed,<br> and learning new tools was not always smooth. <br>But every obstacle became a stepping stone. With every weekly milestone, the July Cohort grew stronger, more confident, and more determined
+      </article>
+      
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>If you’d like to learn more, feel free to <a href="info@emwangila.net">email us</a>.</p>
+    </section>
+  </main>
+
+  <!-- Site Footer -->
+  <footer>
+    <p>&copy; 2025 HTML5 Learning Project | Designed with accessibility & SEO in mind.</p>
+  </footer>
+</body>
+</html>
